@@ -1,0 +1,14 @@
+package com.example.internship_tasks.wifi_logger
+
+import android.content.Context
+import android.util.Log
+import androidx.work.Worker
+import androidx.work.WorkerParameters
+
+class WifiLoger(appContext: Context, workerParameters: WorkerParameters): Worker(appContext, workerParameters)
+{
+    override fun doWork(): Result {
+        Log.d("on internet","connected on Wifi")
+        return Result.success()
+    }
+}

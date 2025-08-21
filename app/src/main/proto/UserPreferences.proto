@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "com.example.internship_tasks.data_store.view";
+option java_multiple_files = true;
+
+message UserPreferences {
+  bool is_darkMode = 1;
+}
